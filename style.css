@@ -439,13 +439,14 @@ p {
 }
 .production-item {
   background: var(--gris);
-@@ -444,765 +443,760 @@
   text-align: center;
   cursor: pointer;
   transition: transform .3s ease, box-shadow .3s ease;
   display: flex;
   flex-direction: column;
-  min-height: 620px;
+  min-height: 700px;
+  padding: 1rem;
+  border-radius: .75rem;
 }
 .production-item:hover {
   transform: scale(1.03);
@@ -453,10 +454,16 @@ p {
 }
 .production-item img {
   width: 100%;
-  height: 380px;
+  height: 500px;
   object-fit: contain;
   border-radius: .5rem;
   margin-bottom: .8rem;
+}
+.production-item h4,
+.production-item p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 /* ============================
    CARROUSEL
