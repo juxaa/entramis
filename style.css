@@ -639,10 +639,6 @@ p {
   font-size: .9rem;
   letter-spacing: .08em;
 }
-.cynthia-photo {
-  transform: scale(1.08);
-  transform-origin: center top;
-}
 /* ============================
    A PROPOS
    ============================ */
