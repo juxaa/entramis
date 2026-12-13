@@ -468,7 +468,7 @@ p {
 .carousel-track {
   display: flex;
   gap: 1rem;
-  animation: scrollCarousel 40s linear infinite;
+  animation: scrollCarousel 60s linear infinite;
 }
 .carousel-track:hover {
   animation-play-state: paused;
