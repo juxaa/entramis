@@ -1200,5 +1200,5 @@ nav a {
 }
 
 .conseil-item:nth-child(4) img {
-  object-position: center 30% !important;
+    object-position: center 80% !important;
 }
