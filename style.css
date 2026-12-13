@@ -640,7 +640,9 @@ p {
   letter-spacing: .08em;
 }
 .cynthia-photo {
-  object-position: center 50%;
+  object-fit: cover;
+  transform: scale(1.15);
+  transform-origin: center center;
 }
 /* ============================
    A PROPOS
