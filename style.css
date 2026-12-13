@@ -435,14 +435,17 @@ p {
   grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
   gap: 2rem;
   margin-top: 2rem;
+  align-items: stretch;
 }
 .production-item {
   background: var(--gris);
-  padding: 1rem;
-  border-radius: .75rem;
+@@ -444,765 +443,760 @@
   text-align: center;
   cursor: pointer;
   transition: transform .3s ease, box-shadow .3s ease;
+  display: flex;
+  flex-direction: column;
+  min-height: 620px;
 }
 .production-item:hover {
   transform: scale(1.03);
@@ -450,6 +453,8 @@ p {
 }
 .production-item img {
   width: 100%;
+  height: auto; 
+  object-fit: contain;
   border-radius: .5rem;
   margin-bottom: .8rem;
 }
