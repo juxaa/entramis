@@ -490,7 +490,7 @@ p {
 }
 @keyframes scrollCarousel {
   0% { transform: translateX(0); }
-  100% { transform: translateX(-3500px); }
+  100% { transform: translateX(-6000px); }
 }
 /* ============================
    LIGHTBOX
